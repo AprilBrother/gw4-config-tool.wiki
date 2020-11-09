@@ -62,7 +62,8 @@ AB BLE Gateway V4从固件v1.4.2开始支持通过mqtt方式更新网关的配�
 | mqtt-username |        string | MQTT用户名 
 | mqtt-password |        string | MQTT密码 
 | mqtt-id-prefix |       string | MQTT的Client ID前缀 
-| mqtt-config-topic |    string | MQTT配置功能的topic前缀
+| cfg-topic |            string | MQTT配置功能的topic
+| one-cfg-topic |            string | MQTT配置单个网关的topic前缀
 | mqtt-config |          uint8  | 是否开启MQTT的配置参数功能，默认为0
 | http-url |             string | HTTP server的URL 
 | filter-uuid |          string | 如果开启了iBeacon的广播过滤选项，可以通过iBeacon UUID过滤，每行一个
