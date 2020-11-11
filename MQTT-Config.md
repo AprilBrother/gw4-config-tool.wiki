@@ -76,7 +76,7 @@ AB BLE Gateway V4从固件v1.4.2开始支持通过mqtt方式更新网关的配�
 
 | 参数           |  类型        | 说明         |
 | -------------- | ------------ | ------------ |
-| wifi-type |            uint8  | WiFi类型, 0=WAP, 1=EAP   
+| wifi-type |            uint8  | WiFi类型, 0=WAP, 1=WPA2 Enterprise   
 | ssid |                 string | WiFi的SSID
 | passcode |             string | WiFi的密码  
 | eap-identity |         string | EAP的identify  
