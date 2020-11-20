@@ -1,6 +1,6 @@
 ## 说明
 
-AB BLE Gateway V4从固件v1.4.2开始支持通过mqtt方式更新网关的配置，支持更新单个网关或同时更新多个网关的参数，从而实现更便捷的部署以及维护网关。
+AB BLE Gateway V4从固件v1.4.x开始支持通过mqtt方式更新网关的配置，支持更新单个网关或同时更新多个网关的参数，从而实现更便捷的部署以及维护网关。
 
 ## 如何实现MQTT配置参数
 
@@ -26,7 +26,11 @@ AB BLE Gateway V4从固件v1.4.2开始支持通过mqtt方式更新网关的配�
         "network": {
             "ssid": "hello",
             "passcode": "12345678"
-        }
+        },
+        "filter-mac": [
+            "123B00000000",
+            "CC0000000000"
+        ]
     }
 }
 ```
@@ -89,3 +93,7 @@ AB BLE Gateway V4从固件v1.4.2开始支持通过mqtt方式更新网关的配�
 | dns-main |             uint32 | 主DNS，仅当eth-dhcp=0时生效  
 | dns-backup |           uint32 | 备用DNS  
 | dns-fallback |         uint32 | 次DNS  
+
+### mac address filter
+
+mac address filter在配置示例中使用了filter-mac这个key，它是一个数组类型。其中每一项都是一个mac address。
