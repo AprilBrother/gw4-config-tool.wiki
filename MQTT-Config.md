@@ -6,10 +6,10 @@ AB BLE Gateway V4从固件v1.4.x开始支持通过mqtt方式更新网关的配�
 
 网关如果配置以MQTT Client方式工作，并且开启了`MQTT Config`功能，在联网之后会尝试订阅两个topic
 
-* `device/config`
-* `device/config/{网关的MAC地址}`，例如网关的mac地址是 `AB123456FDEC`，那么就会订阅 `device/config/AB123456FDEC`
+* `device-config`
+* `device-config-{网关的MAC地址}`，例如网关的mac地址是 `AB123456FDEC`，那么就会订阅 `device/config/AB123456FDEC`
 
-第一个topic用于批量配置参数，第二个用于配置特定的网关参数。往这两个topic之一publish配置信息，即可实现MQTT方式配置参数
+第一个topic用于批量配置参数，第二个用于配置特定的网关参数。往这两个topic之一publish配置信息，即可实现MQTT方式配置参数。这两个topic也可以通过最新的配置工具进行修改
 
 配置信息示例(json格式)
 
